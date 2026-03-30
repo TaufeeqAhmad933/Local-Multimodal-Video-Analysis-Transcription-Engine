@@ -1,0 +1,56 @@
+[
+    {
+        "start": 10.0,
+        "end": 15.0,
+        "sound_type": "Tick",
+        "confidence": 0.151
+    },
+    {
+        "start": 15.0,
+        "end": 20.0,
+        "sound_type": "Single-lens reflex camera",
+        "confidence": 0.221
+    },
+    {
+        "start": 25.0,
+        "end": 30.0,
+        "sound_type": "Thump, thud",
+        "confidence": 0.158
+    },
+    {
+        "start": 30.0,
+        "end": 35.0,
+        "sound_type": "Music",
+        "confidence": 0.207
+    },
+    {
+        "start": 35.0,
+        "end": 40.0,
+        "sound_type": "Drum kit",
+        "confidence": 0.226
+    },
+    {
+        "start": 40.0,
+        "end": 45.0,
+        "sound_type": "Drum kit",
+        "confidence": 0.189
+    },
+    {
+        "start": 45.0,
+        "end": 50.0,
+        "sound_type": "Drum kit",
+        "confidence": 0.237
+    },
+    {
+        "start": 50.0,
+        "end": 55.0,
+        "sound_type": "Drum kit",
+        "confidence": 0.236
+    },
+    {
+        "start": 55.0,
+        "end": 60.0,
+        "sound_type": "Drum kit",
+        "confidence": 0.164
+    }
+]

@@ -1,0 +1,129 @@
+
+{
+    "metadata": {
+        "source_video": "sample.mp4",
+        "total_dialogue_segments": 2,
+        "total_sfx_events": 9,
+        "total_visual_scenes": 12
+    },
+    "modalities": {
+        "visual_timeline": [
+            {
+                "timestamp": 0.0,
+                "description": "a black background with a white and red flower"
+            },
+            {
+                "timestamp": 5.0,
+                "description": "a man standing in a kitchen with a coffee maker.A man wearing a black tank top and shorts stands in a dimly lit kitchen. He is on a phone call while opening a microwave, places an item inside, closes the door, presses buttons, and starts it."
+            },
+            {
+                "timestamp": 10.0,
+                "description": "a microwave sitting on top of a counter"
+            },
+            {
+                "timestamp": 15.0,
+                "description": "a woman sitting at a bar with a glass"
+            },
+            {
+                "timestamp": 20.0,
+                "description": "a clock hanging on the wall in a room"
+            },
+            {
+                "timestamp": 25.0,
+                "description": "a man with a beard and a white shirt"
+            },
+            {
+                "timestamp": 30.0,
+                "description": "a man with a beard and a white shirt"
+            },
+            {
+                "timestamp": 35.0,
+                "description": "a man with tattoos is making a drink.The man intensely uses the chopsticks to hit a glass bowl and the table. Abrupt cut to a dark professional studio where he sits at a full drum kit under dramatic lighting."
+            },
+            {
+                "timestamp": 40.0,
+                "description": "a man playing drums in the dark.The man intensely uses the chopsticks to hit a glass bowl and the table. Abrupt cut to a dark professional studio where he sits at a full drum kit under dramatic lighting."
+            },
+            {
+                "timestamp": 45.0,
+                "description": "a drummer ' s drum in the dark"
+            },
+            {
+                "timestamp": 50.0,
+                "description": "a person playing drums in the dark"
+            },
+            {
+                "timestamp": 55.0,
+                "description": "a man playing drums in the dark"
+            }
+        ],
+        "dialogue_timeline": [
+            {
+                "start": 0.0,
+                "end": 5.0,
+                "text": "Yeah bro, we gotta wait till this appendemic bullshit is over."
+            },
+            {
+                "start": 5.0,
+                "end": 9.0,
+                "text": "Yeah, I'll see you later in like two months."
+            }
+        ],
+        "audio_sfx_timeline": [
+            {
+                "start": 10.0,
+                "end": 15.0,
+                "sound_type": "Tick",
+                "confidence": 0.151
+            },
+            {
+                "start": 15.0,
+                "end": 20.0,
+                "sound_type": "Single-lens reflex camera",
+                "confidence": 0.221
+            },
+            {
+                "start": 25.0,
+                "end": 30.0,
+                "sound_type": "Thump, thud",
+                "confidence": 0.158
+            },
+            {
+                "start": 30.0,
+                "end": 35.0,
+                "sound_type": "Music",
+                "confidence": 0.207
+            },
+            {
+                "start": 35.0,
+                "end": 40.0,
+                "sound_type": "Drum kit",
+                "confidence": 0.226
+            },
+            {
+                "start": 40.0,
+                "end": 45.0,
+                "sound_type": "Drum kit",
+                "confidence": 0.189
+            },
+            {
+                "start": 45.0,
+                "end": 50.0,
+                "sound_type": "Drum kit",
+                "confidence": 0.237
+            },
+            {
+                "start": 50.0,
+                "end": 55.0,
+                "sound_type": "Drum kit",
+                "confidence": 0.236
+            },
+            {
+                "start": 55.0,
+                "end": 60.0,
+                "sound_type": "Drum kit",
+                "confidence": 0.164
+            }
+        ]
+    }
+}

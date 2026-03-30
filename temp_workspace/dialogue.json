@@ -1,0 +1,58 @@
+[
+    {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.0,
+        "text": " Yeah bro, we gotta wait till this appendemic bullshit is over.",
+        "tokens": [
+            50364,
+            865,
+            2006,
+            11,
+            321,
+            3428,
+            1699,
+            4288,
+            341,
+            34116,
+            3438,
+            22676,
+            307,
+            670,
+            13,
+            50614
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.41553592681884766,
+        "compression_ratio": 1.1505376344086022,
+        "no_speech_prob": 0.0764145627617836
+    },
+    {
+        "id": 1,
+        "seek": 0,
+        "start": 5.0,
+        "end": 9.0,
+        "text": " Yeah, I'll see you later in like two months.",
+        "tokens": [
+            50614,
+            865,
+            11,
+            286,
+            603,
+            536,
+            291,
+            1780,
+            294,
+            411,
+            732,
+            2493,
+            13,
+            50814
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.41553592681884766,
+        "compression_ratio": 1.1505376344086022,
+        "no_speech_prob": 0.0764145627617836
+    }
+]

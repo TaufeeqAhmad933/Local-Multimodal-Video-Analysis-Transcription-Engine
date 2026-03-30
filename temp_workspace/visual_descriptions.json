@@ -1,0 +1,50 @@
+[
+    {
+        "timestamp": 0.0,
+        "description": "a black background with a white and red flower"
+    },
+    {
+        "timestamp": 5.0,
+        "description": "a man standing in a kitchen with a coffee maker"
+    },
+    {
+        "timestamp": 10.0,
+        "description": "a microwave sitting on top of a counter"
+    },
+    {
+        "timestamp": 15.0,
+        "description": "a woman sitting at a bar with a glass"
+    },
+    {
+        "timestamp": 20.0,
+        "description": "a clock hanging on the wall in a room"
+    },
+    {
+        "timestamp": 25.0,
+        "description": "a man with a beard and a white shirt"
+    },
+    {
+        "timestamp": 30.0,
+        "description": "a man with a beard and a white shirt"
+    },
+    {
+        "timestamp": 35.0,
+        "description": "a man with tattoos is making a drink"
+    },
+    {
+        "timestamp": 40.0,
+        "description": "a man playing drums in the dark"
+    },
+    {
+        "timestamp": 45.0,
+        "description": "a drummer ' s drum in the dark"
+    },
+    {
+        "timestamp": 50.0,
+        "description": "a person playing drums in the dark"
+    },
+    {
+        "timestamp": 55.0,
+        "description": "a man playing drums in the dark"
+    }
+]
